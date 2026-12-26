@@ -1,0 +1,8 @@
+[[configurations]]
+id = "user:go-build-go-tcp"
+name = "go build go-tcp"
+kind = "go"
+command = "go"
+args = ["build", "go-tcp"]
+debug-adapter = "delve"
+params = { goKind = "build", runAfterBuild = "true", scope = "package", target = "go-tcp" }
